@@ -1,9 +1,58 @@
 <html>
-    <head>
-       <link rel="stylesheet" href="index.css">
-    </head>
-    <body>
-	<script src="index.js"></script>
-    </body>
+  <head>
+    <link rel="stylesheet" href="index.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Smythe&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&family=Spinnaker&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <header class="header">
+      <h1 class="header-title">Jimmy's Diner</h1>
+      <p class="header-desc">The best burgers and pizzas in town.</p>
+    </header>
+    <main>
+      <section id="menu-section">
+        <div class="menu-container">
+          <span class="menu-emoji">🍕</span>
+          <div class="menu-details">
+            <h2 class="menu-name">Pizza</h2>
+            <p class="menu-ingredients">"pepperoni", "mushrom", "mozarella"</p>
+            <p class="menu-price">$14</p>
+          </div>
+          <i class="fa-solid fa-plus"></i>
+        </div>
+        <div class="menu-container">
+          <span class="menu-emoji">🍔</span>
+          <div class="menu-details">
+            <h2 class="menu-name">Hamburger</h2>
+            <p class="menu-ingredients">"beef", "cheese", "lettuce"</p>
+            <p class="menu-price">$12</p>
+          </div>
+          <i class="fa-solid fa-plus"></i>
+        </div>
+        <div class="menu-container">
+          <span class="menu-emoji">🍺</span>
+          <div class="menu-details">
+            <h2 class="menu-name">Beer</h2>
+            <p class="menu-ingredients">"grain", "hops", "yeast", "water"</p>
+            <p class="menu-price">$12</p>
+          </div>
+          <i class="fa-solid fa-plus"></i>
+        </div>
+      </section>
+      <section id="order-section"></section>
+      <section id="modul-section"></section>
+    </main>
+    <script src="index.js" type="module"></script>
+  </body>
 </html>
-

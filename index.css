@@ -1,3 +1,73 @@
 body {
+  margin: 0 auto;
+  width: 600px;
+  font-family: "Smythe", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  background-color: #F5F5F5;
+}
+
+.header {
+  background-image: url("./images/burger1.jpeg");
+  background-size: cover;
+  margin: 0 0 22px 0;
+  height: 167px;
+  color: white;
+  text-shadow: 2px 2px 2px black;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 0 46px;
+}
+
+.header-title{
     margin: 0;
-} 
+    font-size: 39px;
+}
+
+.header-desc{
+    margin: 0;
+    font-size: 23px;
+}
+
+.menu-container{
+    margin: 45px 46px 0 46px;
+    display: flex;
+    border-bottom: 1px solid #D2D2D2;
+    position: relative;
+}
+
+.menu-emoji{
+    font-size: 80px;
+    margin: 0 15px 0 0;
+}
+
+.menu-details{
+    margin: 0 0 40px 0;
+}
+
+.menu-name {
+    margin: 0;
+    font-size: 28px;
+}
+
+.menu-ingredients{
+    margin: 0;
+    font-size: 16px;
+    color: #8B8B8B;
+    margin: 8px 0;
+}
+
+.menu-price{
+    margin: 0;
+    font-size: 20px;
+}
+
+i {
+    position: absolute;
+    right: 5px;
+    top: 5px;
+    border: 1px solid #DEDEDE;
+    border-radius: 50%;
+    padding: 5px;
+}
