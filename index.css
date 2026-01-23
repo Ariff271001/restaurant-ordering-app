@@ -4,7 +4,7 @@ body {
   font-family: "Smythe", system-ui;
   font-weight: 400;
   font-style: normal;
-  background-color: #F5F5F5;
+  background-color: #f5f5f5;
 }
 
 .header {
@@ -20,54 +20,128 @@ body {
   padding: 0 46px;
 }
 
-.header-title{
-    margin: 0;
-    font-size: 39px;
+.header-title {
+  margin: 0;
+  font-size: 39px;
 }
 
-.header-desc{
-    margin: 0;
-    font-size: 23px;
+.header-desc {
+  margin: 0;
+  font-size: 23px;
 }
 
-.menu-container{
-    margin: 45px 46px 0 46px;
-    display: flex;
-    border-bottom: 1px solid #D2D2D2;
-    position: relative;
+.menu-container {
+  margin: 45px 46px 0 46px;
+  display: flex;
+  border-bottom: 1px solid #d2d2d2;
+  position: relative;
 }
 
-.menu-emoji{
-    font-size: 80px;
-    margin: 0 15px 0 0;
+.menu-emoji {
+  font-size: 80px;
+  margin: 0 15px 0 0;
 }
 
-.menu-details{
-    margin: 0 0 40px 0;
+.menu-details {
+  margin: 0 0 40px 0;
 }
 
 .menu-name {
-    margin: 0;
-    font-size: 28px;
+  margin: 0;
+  font-size: 28px;
 }
 
-.menu-ingredients{
-    margin: 0;
-    font-size: 16px;
-    color: #8B8B8B;
-    margin: 8px 0;
+.menu-ingredients {
+  margin: 0;
+  font-size: 16px;
+  color: #8b8b8b;
+  margin: 8px 0;
 }
 
-.menu-price{
-    margin: 0;
-    font-size: 20px;
+.menu-price {
+  margin: 0;
+  font-size: 20px;
 }
 
 i {
-    position: absolute;
-    right: 5px;
-    top: 5px;
-    border: 1px solid #DEDEDE;
-    border-radius: 50%;
-    padding: 5px;
+  position: absolute;
+  right: 5px;
+  top: 5px;
+  border: 1px solid #dedede;
+  border-radius: 50%;
+  padding: 5px;
+}
+
+.order-container {
+  margin: 20px 46px 0 46px;
+  display: flex;
+}
+
+.order-name,
+.order-remove,
+.order-price {
+  margin: 0;
+}
+
+.order-name {
+  font-size: 28px;
+  padding: 0 10px 0 0;
+}
+
+.order-remove {
+  font-size: 12px;
+  padding-top: 10px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  color: BBBBBB;
+  text-shadow: 0 0 1px grey;
+}
+
+.order-price {
+  font-size: 20px;
+  margin-left: auto;
+  padding-top: 10px;
+}
+
+#order-title {
+  font-size: 28px;
+  text-align: center;
+  margin-top: 25px;
+}
+
+.order-total {
+  display: flex;
+  margin: 20px 46px 40px 46px;
+  border-top: 1px solid black;
+  padding-top: 14px;
+}
+
+.order-total h3,
+.total-price {
+  margin: 0;
+}
+
+.order-total h3 {
+  font-size: 28px;
+}
+
+.total-price {
+  margin-left: auto;
+  font-size: 20px;
+  padding-top: 5px;
+}
+
+.complete-btn {
+  border: none;
+  background: #16db99;
+  color: white;
+  text-align: center;
+  display: block;
+  width: 100%;
+  padding: 15px 0;
+  font-size: 16px;
+}
+
+.btn-container {
+  padding: 0 46px;
+  margin-bottom: 50px;
 }
