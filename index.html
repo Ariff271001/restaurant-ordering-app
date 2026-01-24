@@ -25,7 +25,7 @@
       </section>
       <section id="order-section">
       </section>
-      <section id="modal-section">
+      <section id="modal-section" class="hide">
         <div class="modal-container">
             <h2 class="modal-title">Enter card details</h2>
             <form>
@@ -35,9 +35,9 @@
                 <input type="number" name="card" id="card" required>
                 <label for="cvv">Enter CVV</label>
                 <input type="text" name="cvv" id="cvv" maxlength="3" required>
-                <button type="submit" id="modal-btn">Pay</button>
+                <button type="submit" id="pay-btn">Pay</button>
             </form>
-            <i class="fa-regular fa-circle-xmark"></i>
+            <i class="fa-regular fa-circle-xmark" id="close-modal"></i>
         </div>
       </section>
     </main>

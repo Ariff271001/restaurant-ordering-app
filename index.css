@@ -94,6 +94,7 @@ i {
   font-family: Verdana, Geneva, Tahoma, sans-serif;
   color: BBBBBB;
   text-shadow: 0 0 1px grey;
+  cursor: pointer;
 }
 
 .order-price {
@@ -130,7 +131,7 @@ i {
   padding-top: 5px;
 }
 
-.complete-btn {
+.complete-btn, .thanks-msg{
   border: none;
   background: #16db99;
   color: white;
@@ -141,9 +142,13 @@ i {
   font-size: 16px;
 }
 
-.btn-container {
+.btn-container, .thanks-container {
   padding: 0 46px;
   margin-bottom: 50px;
+}
+
+.hide{
+    display: none;
 }
 
 .modal-container{
@@ -159,7 +164,6 @@ i {
     padding: 10px 20px;
     box-shadow: 0 0 200px grey;
     border-radius: 10px;
-    display: none;
 }
 
 form{
@@ -173,7 +177,7 @@ form{
     font-weight: bold;
 }
 
-#modal-btn{
+#pay-btn{
   border: none;
   background: #16db99;
   color: white;
