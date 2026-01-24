@@ -22,55 +22,24 @@
     </header>
     <main>
       <section id="menu-section">
-        <div class="menu-container">
-          <span class="menu-emoji">🍕</span>
-          <div class="menu-details">
-            <h2 class="menu-name">Pizza</h2>
-            <p class="menu-ingredients">"pepperoni", "mushrom", "mozarella"</p>
-            <p class="menu-price">$14</p>
-          </div>
-          <i class="fa-solid fa-plus"></i>
-        </div>
-        <div class="menu-container">
-          <span class="menu-emoji">🍔</span>
-          <div class="menu-details">
-            <h2 class="menu-name">Hamburger</h2>
-            <p class="menu-ingredients">"beef", "cheese", "lettuce"</p>
-            <p class="menu-price">$12</p>
-          </div>
-          <i class="fa-solid fa-plus"></i>
-        </div>
-        <div class="menu-container">
-          <span class="menu-emoji">🍺</span>
-          <div class="menu-details">
-            <h2 class="menu-name">Beer</h2>
-            <p class="menu-ingredients">"grain", "hops", "yeast", "water"</p>
-            <p class="menu-price">$12</p>
-          </div>
-          <i class="fa-solid fa-plus"></i>
-        </div>
       </section>
       <section id="order-section">
-        <h2 id="order-title">Your Order</h2>
-        <div class="order-container">
-          <h3 class="order-name">Pizza</h3>
-          <p class="order-remove">remove</p>
-          <p class="order-price">$14</p>
-        </div>
-        <div class="order-container">
-          <h3 class="order-name">Beer</h3>
-          <p class="order-remove">remove</p>
-          <p class="order-price">$12</p>
-        </div>
-        <div class="order-total">
-          <h3>Total Price:</h3>
-          <p class="total-price">$26</p>
-        </div>
-        <div class="btn-container">
-          <button class="complete-btn">Complete Order</button>
+      </section>
+      <section id="modal-section">
+        <div class="modal-container">
+            <h2 class="modal-title">Enter card details</h2>
+            <form>
+                <label for="name">Enter your name</label>
+                <input type="text" name="name" id="name" required>
+                <label for="card">Enter your card number</label>
+                <input type="number" name="card" id="card" required>
+                <label for="cvv">Enter CVV</label>
+                <input type="text" name="cvv" id="cvv" maxlength="3" required>
+                <button type="submit" id="modal-btn">Pay</button>
+            </form>
+            <i class="fa-regular fa-circle-xmark"></i>
         </div>
       </section>
-      <section id="modul-section"></section>
     </main>
     <script src="index.js" type="module"></script>
   </body>
